@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trần Đức Bảo - Portfolio CNTT</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #eef2f7; }
+.container { max-width: 600px; margin: auto; padding: 12px; }
+header { text-align: center; background: #1f4e79; color: white; padding: 12px; border-radius: 8px; }
+.card { background: white; padding: 16px; margin-top: 12px; border-radius: 8px; }
+img { display: block; width: 130px; max-width: 100%; margin: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 6px; }
+input, textarea { display: block; width: 100%; margin-bottom: 8px; padding: 8px; }
+button { padding: 8px 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Trần Đức Bảo</h1>
+    <p>Sinh viên ngành CNTT</p>
+    <p>Trường Đại học Giao thông Vận tải (UTC)</p>
+  </header>
+  <section class="card">
+    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23dce8f4'/%3E%3Ccircle cx='50' cy='38' r='18' fill='%231f4e79'/%3E%3Cpath d='M15 100c0-50 70-50 70 0z' fill='%231f4e79'/%3E%3C/svg%3E" alt="Ảnh đại diện Trần Đức Bảo">
+    <h2>Giới thiệu bản thân</h2>
+    <p>Mình là sinh viên Khoa Công nghệ thông tin – UTC.</p>
+    <h2>Sở thích</h2>
+    <ul>
+      <li>Lập trình web</li>
+      <li>Nghe nhạc</li>
+      <li>Đá bóng</li>
+    </ul>
+    <h2>Kỹ năng</h2>
+    <table>
+      <tr><th>Kỹ năng</th><th>Mức độ</th></tr>
+      <tr><td>HTML5</td><td>Cơ bản</td></tr>
+      <tr><td>CSS</td><td>Cơ bản</td></tr>
+    </table>
+    <p><a href="https://utc.edu.vn">Website trường UTC</a></p>
+    <h2>Liên hệ</h2>
+    <form action="mailto:email@example.com" method="post" enctype="text/plain">
+      <input name="hoten" placeholder="Họ tên" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <textarea name="noidung" placeholder="Nội dung"></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+  </section>
+</div>
+</body>
+</html>
